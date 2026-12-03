@@ -1,0 +1,77 @@
+# SignalMapper Privacy Policy
+
+Effective date: November 29, 2026  
+Contact: info@sendprobe.com
+
+SignalMapper is an Android app that records your phone's cellular signal (strength, quality, band, cell and network)
+together with your location, and shows the results on a map on your phone.
+
+## What stays on your phone
+
+Everything SignalMapper records is stored only on your phone unless you turn on contributing (below). This includes
+your full location history, your sessions and any files you export. Exported files go only where you send them with
+Android's share menu.
+
+## Contributing (off by default)
+
+You can choose to share readings to help build a public map of cellular coverage. This is off unless you turn it on in
+Settings and agree on the consent screen, and you can turn it off at any time.
+
+When contributing is on, the app uploads:
+
+- Signal readings: strength, quality, band, cell ID and network type, with the time of each reading.
+- The mobile network each reading was on and your SIM's home network (for example, Verizon).
+- Where each reading was taken, rounded to about 11 m, with your speed and direction of travel, and whether the
+  location came from a simulated (mock) source.
+- Your phone model, Android version and app version.
+- A random install ID that changes every 30 days.
+- A separate random contributor ID that links your uploads to the points you earn. It is a pseudonym, not your name.
+
+The app never uploads:
+
+- Your name, phone number, email, IMEI, SIM serial or advertising ID.
+- Readings near places where you stay for a long time, such as home or work, or near private places you add.
+- The start and end of each trip.
+
+This filtering happens on your phone before anything is queued for upload. Readings recorded before you turned
+contributing on are only shared if you choose that on the consent screen.
+
+Shared data is minimized and de-identified, not anonymous: a few trips can still point to a person.
+
+## How shared data is used
+
+Uploaded readings are combined with other contributors' readings into coverage statistics for map areas (hexagons
+roughly 130 m to 350 m across). These area statistics are published as a coverage map. Individual readings and
+trips are not published. We do not sell data, show ads or use the data to profile you.
+
+## How long it is kept
+
+Uploaded readings are kept for up to 90 days. The coverage maps built from them are kept longer and do not contain
+individual readings.
+
+## Stopping and deletion
+
+Turn off contributing in Settings at any time. Stopping removes anything still waiting to upload. To ask for readings
+already uploaded to be deleted, email info@sendprobe.com with the install ID shown in Settings (the first 8
+characters are enough). We delete the readings uploaded under that ID. Earlier install IDs (it changes every 30 days)
+are not kept on your phone, so readings sent under them cannot be matched to you; they are deleted automatically
+within 90 days.
+
+## Other services the app uses
+
+- **Map tiles:** the map downloads images from OpenStreetMap's tile servers, which receive your IP address and the map
+  area you are viewing. See the OpenStreetMap Foundation privacy policy: https://osmfoundation.org/wiki/Privacy_Policy
+- **Location:** the app uses Google Play services to get your location. Google's handling of that data is covered by
+  Google's privacy policy: https://policies.google.com/privacy
+
+## Security
+
+Uploads use encrypted connections (HTTPS).
+
+## Children
+
+SignalMapper is not directed at children under 13.
+
+## Changes
+
+If this policy changes what is shared, the app asks for your agreement again before uploading anything more.
