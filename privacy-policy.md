@@ -75,3 +75,4 @@ SignalMapper is not directed at children under 13.
 ## Changes
 
 If this policy changes what is shared, the app asks for your agreement again before uploading anything more.
+- **Play Integrity:** when you contribute, the app asks Google Play for an integrity check (that it is the genuine app on a genuine device) and sends the result to our server, which asks Google to verify it. The check carries a random install ID and the app version, not your name or location. See Google's privacy policy: https://policies.google.com/privacy
