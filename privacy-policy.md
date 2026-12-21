@@ -26,7 +26,8 @@ When contributing is on, the app uploads:
 - Your phone model, Android version and app version.
 - A random install ID that changes every 30 days.
 - A separate random contributor ID that stays the same when the install ID changes, so we can delete everything you
-  uploaded. It is a pseudonym, not your name.
+  uploaded and count you only once when deciding whether an area has
+  enough contributors to publish. It is a pseudonym, not your name.
 
 The app never uploads:
 
@@ -61,7 +62,7 @@ server its contributor ID when it checks in, and the server keeps a link from ea
 for 90 days after that install last checked in (longer only while readings uploaded under it still exist). If you have
 turned contributing off, your phone sends the contributor ID once, only when you press the delete button, so the server
 can find your earlier uploads; that request is deleted together with them. The link is
-used only for deletion; it is deleted together with your readings. Backups made by our
+used only for deletion and for that count; it is deleted together with your readings. Backups made by our
 hosting provider may keep deleted data for a short time until they expire.
 
 If you cannot use the app, email info@sendprobe.com with the install ID shown in Settings (the first 8 characters are
