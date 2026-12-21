@@ -1,6 +1,6 @@
 # SignalMapper Privacy Policy
 
-Effective date: November 29, 2026  
+Effective date: December 21, 2026
 Contact: info@sendprobe.com
 
 SignalMapper is an Android app that records your phone's cellular signal (strength, quality, band, cell and network)
@@ -41,7 +41,7 @@ Shared data is minimized and de-identified, not anonymous: a few trips can still
 ## How shared data is used
 
 Uploaded readings are combined with other contributors' readings into coverage statistics for map areas (hexagons
-roughly 130 m to 350 m across). These area statistics are published as a coverage map. Individual readings and
+roughly 130 m to 2.5 km across). These area statistics are published as a coverage map. Individual readings and
 trips are not published. We do not sell data, show ads or use the data to profile you.
 
 ## How long it is kept
@@ -51,19 +51,28 @@ individual readings.
 
 ## Stopping and deletion
 
-Turn off contributing in Settings at any time. Stopping removes anything still waiting to upload. To ask for readings
-already uploaded to be deleted, email info@sendprobe.com with the install ID shown in Settings (the first 8
-characters are enough). We delete the readings uploaded under that ID. Earlier install IDs (it changes every 30 days)
-are not kept on your phone, so readings sent under them cannot be matched to you; they are deleted automatically
-within 90 days.
+Turn off contributing in Settings at any time. Stopping removes anything still waiting to upload.
+
+To delete what you have already uploaded, use **Settings > Delete uploaded data**. It asks our server to delete every
+reading uploaded from your phone under any of its install IDs, and to recalculate the coverage maps without them before
+it answers. To make this possible across the 30-day install ID changes, while contributing is on your phone tells our
+server its contributor ID when it checks in, and the server keeps a link from each install ID to that contributor ID
+for 90 days after that install last checked in (longer only while readings uploaded under it still exist). If you have
+turned contributing off, your phone sends the contributor ID once, only when you press the delete button, so the server
+can find your earlier uploads; that request is deleted together with them. The link is
+used for deletion, and for points once they launch; it is deleted together with your readings. Backups made by our
+hosting provider may keep deleted data for a short time until they expire.
+
+If you cannot use the app, email info@sendprobe.com with the install ID shown in Settings (the first 8 characters are
+enough) and we delete the readings uploaded under that ID.
 
 ## Other services the app uses
 
 - **Map tiles:** the map downloads images from OpenStreetMap's tile servers, which receive your IP address and the map
   area you are viewing. See the OpenStreetMap Foundation privacy policy: https://osmfoundation.org/wiki/Privacy_Policy
+- **Play Integrity:** when you contribute, the app asks Google Play for an integrity check (that it is the genuine app on a genuine device) and sends the result to our server, which asks Google to verify it. The check carries a random install ID and the app version, not your name or location. See Google's privacy policy: https://policies.google.com/privacy
 - **Location:** the app uses Google Play services to get your location. Google's handling of that data is covered by
   Google's privacy policy: https://policies.google.com/privacy
-- **Play Integrity:** when you contribute, the app asks Google Play for an integrity check (that it is the genuine app on a genuine device) and sends the result to our server, which asks Google to verify it. The check carries a random install ID and the app version, not your name or location. See Google's privacy policy: https://policies.google.com/privacy
 
 ## Security
 
