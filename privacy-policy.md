@@ -14,7 +14,7 @@ Android's share menu.
 
 ## Contributing (off by default)
 
-You can choose to share readings to help build a public map of cellular coverage. This is off unless you turn it on in
+You can choose to share readings to help build public statistics about cellular coverage. This is off unless you turn it on in
 Settings and agree on the consent screen, and you can turn it off at any time.
 
 When contributing is on, the app uploads:
@@ -25,7 +25,8 @@ When contributing is on, the app uploads:
   location came from a simulated (mock) source.
 - Your phone model, Android version and app version.
 - A random install ID that changes every 30 days.
-- A separate random contributor ID that links your uploads to the points you earn. It is a pseudonym, not your name.
+- A separate random contributor ID that stays the same when the install ID changes, so we can delete everything you
+  uploaded. It is a pseudonym, not your name.
 
 The app never uploads:
 
@@ -41,12 +42,12 @@ Shared data is minimized and de-identified, not anonymous: a few trips can still
 ## How shared data is used
 
 Uploaded readings are combined with other contributors' readings into coverage statistics for map areas (hexagons
-roughly 130 m to 2.5 km across). These area statistics are published as a coverage map. Individual readings and
+roughly 130 m to 2.5 km across). These area statistics are available to anyone through our server. Individual readings and
 trips are not published. We do not sell data, show ads or use the data to profile you.
 
 ## How long it is kept
 
-Uploaded readings are kept for up to 90 days. The coverage maps built from them are kept longer and do not contain
+Uploaded readings are kept for up to 90 days. The area statistics built from them are kept longer and do not contain
 individual readings.
 
 ## Stopping and deletion
@@ -54,13 +55,13 @@ individual readings.
 Turn off contributing in Settings at any time. Stopping removes anything still waiting to upload.
 
 To delete what you have already uploaded, use **Settings > Delete uploaded data**. It asks our server to delete every
-reading uploaded from your phone under any of its install IDs, and to recalculate the coverage maps without them before
+reading uploaded from your phone under any of its install IDs, and to recalculate the coverage statistics without them before
 it answers. To make this possible across the 30-day install ID changes, while contributing is on your phone tells our
 server its contributor ID when it checks in, and the server keeps a link from each install ID to that contributor ID
 for 90 days after that install last checked in (longer only while readings uploaded under it still exist). If you have
 turned contributing off, your phone sends the contributor ID once, only when you press the delete button, so the server
 can find your earlier uploads; that request is deleted together with them. The link is
-used for deletion, and for points once they launch; it is deleted together with your readings. Backups made by our
+used only for deletion; it is deleted together with your readings. Backups made by our
 hosting provider may keep deleted data for a short time until they expire.
 
 If you cannot use the app, email info@sendprobe.com with the install ID shown in Settings (the first 8 characters are
